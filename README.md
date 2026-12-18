@@ -2,6 +2,8 @@
 
 같이 가는 제주는 이동약자와 동반자가 제주 여행을 계획할 때, 관광지까지 어떻게 이동할지와 도착 후 어떤 시설과 동선을 확인해야 할지를 함께 보여 주는 AI 여행 플래너입니다. 날짜, 이동수단, 보조기구, 필요한 시설을 선택하거나 채팅으로 알려 주면 일정을 만들고, 후속 요청으로 일정이나 숙소를 바꿀 수 있습니다.
 
+🏆 [제주 AI 빅데이터 Agent 챌린지](https://daker.ai/public/hackathons/jeju-ai-bigdata-agent-challenge) 최종 리더보드 **33위** (참가 781팀 중 상위 4.2%)
+
 ## 주요 기능
 
 | 기능 | 화면에서 확인할 수 있는 내용 |
@@ -59,3 +61,10 @@ React와 Vite로 화면을 구성하고, FastAPI 백엔드에서 LangChain Agent
 관광지와 접근성 자료는 제주데이터허브와 공공데이터포털 자료를 가공해 사용합니다. 데이터와 사진의 세부 출처는 [원본 데이터 명세](docs/raw-data.md)와 [장소별 사진 출처](docs/place-photo-sources.md)에 정리했습니다.
 
 [플래너 동작과 검증 기록](docs/chat-planner.md) · [API 명세](docs/api.md) · [PDF 다운로드](docs/itinerary-pdf.md) · [이메일 발송](docs/itinerary-email.md)
+
+## 팀 구성
+
+| 팀원 | 담당 |
+|---|---|
+| [유다연](https://github.com/JejuIcetea7) | 데이터 구축 · 일정 생성 Agent · Agent 성능 평가 |
+| [K0HA2O](https://github.com/K0HA2O) | 이동 경로 API 연동 · 생성 일정 자동 검증 · 프론트엔드 · 배포 |
